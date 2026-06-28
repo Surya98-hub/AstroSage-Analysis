@@ -32,4 +32,4 @@ The project culminated in a dynamic Excel dashboard featuring:
 ---
 
 ## 👨‍💻 Author
-**Surya Jeyasubramanian**  
+## Surya Jeyasubramanian 
