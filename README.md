@@ -35,4 +35,4 @@ The project culminated in a dynamic Excel dashboard featuring:
 
 ## Surya Jeyasubramanian 
 
-[![LinkedIn ](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)]([https://www.linkedin.com/in/your-linkedin-profile](https://www.linkedin.com/in/surya-jai-79830917a/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)]([https://www.linkedin.com/in/your-linkedin-profile](https://www.linkedin.com/in/surya-jai-79830917a/))
